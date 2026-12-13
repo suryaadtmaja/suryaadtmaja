@@ -2,8 +2,6 @@
 
 I'm Surya, a Frontend Developer with over six years of experience building web applications with Vue.js and other JavaScript frameworks. On this GitHub profile, you'll find commits from my daily work, along with experiments, learning projects, and various code snippets.
 
-I started learning to program with Ruby, and later moved to JavaScript as my main language. In 2024, I began learning Go because I enjoy exploring new programming languages. This interest motivates me to keep learning and trying new things.
-
 
 [Javascript Artefact](https://github.com/suryaadtmaja?tab=repositories&q=&type=&language=javascript&sort=) | [Typescript Artefact](https://github.com/suryaadtmaja?tab=repositories&q=&type=&language=typescript&sort=) | [Ruby Artefact](https://github.com/suryaadtmaja?tab=repositories&q=&type=&language=ruby&sort=) | [UI Artefact](https://github.com/suryaadtmaja?tab=repositories&q=&type=&language=html&sort=) | [Go](https://github.com/suryaadtmaja?tab=repositories&q=&type=&language=go&sort=) | [Vue / Nuxt](https://github.com/suryaadtmaja?tab=repositories&q=&type=&language=vue&sort=)
 
